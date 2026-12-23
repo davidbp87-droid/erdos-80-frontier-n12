@@ -33,3 +33,5 @@ web, Zenodo): no n = 12 values found; that is a search miss, not proof.
 Tools: Muse (Anthropic) chose the problem, wrote encoder/heuristic/
 text and ran the computation; CaDiCaL 3.1.1 produced the proofs,
 drat-trim checked them. No Lean, no human mathematician.
+
+Repository: https://github.com/davidbp87-droid/erdos-80-frontier-n12 (commit ebc9c5e)
